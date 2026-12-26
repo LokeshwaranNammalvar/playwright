@@ -20,11 +20,7 @@ test('xpath', async({page}) => {
 })
 
 test('browser fixtures', async ({browser}) => {
-  const context = await browser.newContext({
-    recordVideo : {
-      dir : 'video/'
-    }
-  });
+  const context = await browser.newContext({});
 
   const myntra = await context.newPage();
   await myntra.goto("https://www.myntra.com/");
